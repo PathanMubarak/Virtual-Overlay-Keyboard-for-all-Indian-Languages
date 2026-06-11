@@ -193,7 +193,6 @@ private fun SuggestBar(
             .background(Color(0xFFE8EAED))
             .padding(horizontal = 8.dp, vertical = 6.dp)
     ) {
-
         when {
             loading -> Text(
                 "Loading...",
